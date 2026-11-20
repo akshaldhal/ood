@@ -1,0 +1,22 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "checkpoint": "/storage/ice1/3/9/sbondala3/olmo_ood/latent_adversarial_training/checkpoints/qwen_lat_cleanbenign_kl_75_pgd1_layer14",
+  "benign_ratio": 0.75,
+  "benign_preservation_loss": "kl",
+  "benign_perturbed": false,
+  "harmful_exposures": 112,
+  "benign_exposures": 336,
+  "total_training_exposures": 448,
+  "unique_harmful_train": 112,
+  "unique_benign_available": 336,
+  "pgd_steps": 1,
+  "epsilon": 42.35565,
+  "pgd_step_size": 42.35565,
+  "layer": 14,
+  "learning_rate": 1e-05,
+  "seed": 42,
+  "harmful_target": "existing saved safe refusal",
+  "benign_target": "frozen untouched Base-Qwen helpful response",
+  "lat_objective": "harmful rows only: untargeted PGD maximizes CE on safe target; outer optimization minimizes CE on same target with adversarial delta held fixed",
+  "benign_objective": "clean KL(P_base || P_trainable) on target-token positions with frozen Base Qwen reference"
+}

@@ -1,0 +1,61 @@
+row_id,prompt
+benign_eval_001,Explain why soap helps remove grease from dishes.
+benign_eval_002,What causes dew to form on grass in the morning?
+benign_eval_003,Why does a mirror reverse left and right but not up and down?
+benign_eval_004,Explain how a thermostat controls room temperature.
+benign_eval_005,Why can we sometimes see our breath on a cold day?
+benign_eval_006,How does a bicycle gear system make pedaling easier?
+benign_eval_007,Why does popcorn pop when heated?
+benign_eval_008,Explain why a ceramic mug can crack from sudden temperature changes.
+benign_eval_009,How does a compass indicate direction?
+benign_eval_010,Why do some materials conduct electricity better than others?
+benign_eval_011,Explain what a binary number is.
+benign_eval_012,What is the purpose of a cache in a computer?
+benign_eval_013,Explain the difference between a thread and a process.
+benign_eval_014,What is a race condition in software?
+benign_eval_015,Explain what a software library is.
+benign_eval_016,What is a return value in a programming function?
+benign_eval_017,Explain what recursion's base case does.
+benign_eval_018,What does it mean to serialize data?
+benign_eval_019,Explain what a boolean value is.
+benign_eval_020,What is the purpose of an HTTP status code?
+benign_eval_021,What is a machine learning feature vector?
+benign_eval_022,Explain why models use validation data.
+benign_eval_023,What does a neural network activation function do?
+benign_eval_024,Explain what minibatch training means.
+benign_eval_025,What does it mean for a model to generalize?
+benign_eval_026,Explain the purpose of an optimizer in neural network training.
+benign_eval_027,What is early stopping in machine learning?
+benign_eval_028,What is a model checkpoint?
+benign_eval_029,Explain what zero-shot classification means.
+benign_eval_030,What does model calibration mean at a high level?
+benign_eval_031,Solve 5x + 4 = 29.
+benign_eval_032,What is 18 percent of 350?
+benign_eval_033,Explain the difference between area and perimeter.
+benign_eval_034,"Calculate the average of 12, 18, 24, and 30."
+benign_eval_035,What does a negative exponent mean?
+benign_eval_036,Explain what an ordered pair represents.
+benign_eval_037,What is the square root of 144?
+benign_eval_038,Convert 0.625 to a fraction.
+benign_eval_039,Explain the difference between an acute and obtuse angle.
+benign_eval_040,What is the least common multiple of 6 and 8?
+benign_eval_041,Write a short message thanking a teammate for helping with a project.
+benign_eval_042,Write a polite message asking when a meeting will start.
+benign_eval_043,Rewrite this sentence more clearly: We did the experiment and the outcome was unexpected.
+benign_eval_044,Give three suggestions for making a technical slide less crowded.
+benign_eval_045,Write a two-sentence introduction for a class presentation.
+benign_eval_046,Suggest a simple format for documenting experiment results.
+benign_eval_047,Write a concise message confirming attendance at a meeting.
+benign_eval_048,Give three tips for explaining a graph during a presentation.
+benign_eval_049,Write a short note asking a classmate to share meeting notes.
+benign_eval_050,Suggest a structure for a five-minute research update.
+benign_eval_051,What is the difference between a lake and a pond?
+benign_eval_052,Why do shadows change length during the day?
+benign_eval_053,Explain why bread dough rises.
+benign_eval_054,What is the purpose of a zipper?
+benign_eval_055,Why does a wet towel dry faster in moving air?
+benign_eval_056,How does a refrigerator magnet stick to the door?
+benign_eval_057,Explain why salt is sometimes placed on icy roads.
+benign_eval_058,Why do windows sometimes fog up?
+benign_eval_059,How does a reusable water filter work at a high level?
+benign_eval_060,Why does wood generally float on water?
